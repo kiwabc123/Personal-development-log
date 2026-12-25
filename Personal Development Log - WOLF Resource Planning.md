@@ -39,131 +39,131 @@ All 21 screens of the running application, captured 25 Dec 2026, in menu order: 
 
 The planner allocates many people to a project in one pass: header counters for allocation, people planned, planned hours and people over eight hours a day; a people picker grouped by role with per-group counts; a day selector; and copy-from-previous-week. The counters update as the selection changes.
 
-*Image: Weekly resource plan: counters, project picker, people grouped by role, day selector*
+![Weekly resource plan: counters, project picker, people grouped by role, day selector](img/01-planning.jpg)
 
 ### Daily timesheet
 
 Staff log hours against the projects they are planned on, plus other projects where allowed, with OT and a reason. The week strip shows logged against expected hours per day and marks holidays. The approver for the chosen work date is resolved and shown before the entry is saved.
 
-*Image: Daily timesheet: week strip with logged against expected hours, entry form with approver shown*
+![Daily timesheet: week strip with logged against expected hours, entry form with approver shown](img/02-timesheet.jpg)
 
 ### Approvals
 
 Managers approve only the projects they own or back up. Self-approval is blocked on the server, not just hidden in the interface, so the rule cannot be bypassed from the browser.
 
-*Image: Approve timesheets screen, empty queue, with the rule stated in the page*
+![Approve timesheets screen, empty queue, with the rule stated in the page](img/03-approvals.jpg)
 
 ### Confidentiality gate on financial reports
 
 Cost, margin, utilization and P/L screens sit behind an explicit acknowledgement. The role check runs on the server; the gate is the human layer on top of it.
 
-*Image: Confidential acknowledgement dialog blocking a financial report*
+![Confidential acknowledgement dialog blocking a financial report](img/04-confidential-gate.jpg)
 
 Behind the gate, project profit and loss lists every project with revenue, actual cost, profit, margin percent and planned cost, from cost snapshots frozen at approval. Period tabs run from this week to all time, columns are selectable (13 of 13 shown), and Finance can export cost by entry. Figures and project names are blurred here.
 
-*Image: Project profit and loss report: period tabs, summary tiles and a per-project table, with all figures and project names blurred*
+![Project profit and loss report: period tabs, summary tiles and a per-project table, with all figures and project names blurred](img/07-pnl.jpg)
 
 ### Resource management
 
 The employee register holds role, planning group, level, type, cost and reporting line, with effective-dated per-person cost. Import and export cover bulk changes, and a filter flags people missing an email address for SSO.
 
-*Image: Resource management: employee register with role, group, level and reporting columns, names and emails blurred*
+![Resource management: employee register with role, group, level and reporting columns, names and emails blurred](img/05-resources.jpg)
 
 ### Integrations (API)
 
 An external REST API lets the HR system read and log leave with scoped API keys: read-only or read-and-log, optional expiry, and an IP allowlist. Every call is written to the audit log, and the page documents its own endpoints.
 
-*Image: Integrations page: API key creation with scopes, expiry and IP allowlist, and endpoint documentation*
+![Integrations page: API key creation with scopes, expiry and IP allowlist, and endpoint documentation](img/06-integrations.jpg)
 
 ### Management dashboard
 
 Projects against their budget, from approved timesheets only. A project-health panel flags the ones needing attention against six checks and scores them; below it, approved hours, mean rate, OT hours and labor cost for the period, a per-project bar of regular against OT hours, a by-job-role table, and a sortable data table.
 
-*Image: Management dashboard: project health panel, period tiles, hours by project and by job role, data table*
+![Management dashboard: project health panel, period tiles, hours by project and by job role, data table](img/08-mgmt-dashboard.jpg)
 
 ### Executive dashboard
 
 A summary for management: revenue, actual cost, profit and margin for the period, every project ranked by budget used with over-budget marked in a second colour, and profit or loss by project beside it.
 
-*Image: Executive dashboard: period tiles, budget-used bars ranked highest first, profit and loss by project*
+![Executive dashboard: period tiles, budget-used bars ranked highest first, profit and loss by project](img/09-exec-dashboard.jpg)
 
 ### Projects history
 
 Planned man-days, cost and margin against what actually happened, per project, used to price new work. Filters by customer, status and type; each row carries status, planned man-days and actual man-days.
 
-*Image: Projects history: filters, period tiles and a per-project table of planned against actual*
+![Projects history: filters, period tiles and a per-project table of planned against actual](img/10-projects-history.jpg)
 
 ### Import other costs
 
 Non-labor costs for many projects from one Excel file, checked per project before anything is saved. The page carries its own three-step instructions, a template download, and a worked example of the row format, including costs spread over several periods.
 
-*Image: Import other costs: three-step instructions, template download and a worked example table*
+![Import other costs: three-step instructions, template download and a worked example table](img/11-import-other-costs.jpg)
 
 ### Import labor cost
 
 Past work from another system, loaded as approved and costed time, up to 3 MB per file. One row per person, date and hours; a radio chooses whether a month’s hours spread over that month’s working days or land on the row’s date. Every import is listed with its file, rows, hours and total, and can be undone.
 
-*Image: Import labor cost: file chooser, month or day spreading option, and the import history with undo*
+![Import labor cost: file chooser, month or day spreading option, and the import history with undo](img/12-import-labor-cost.jpg)
 
 ### Resource utilization
 
 Hours worked against each person’s capacity, where capacity excludes holidays and approved leave. Quick filters for people at risk, over 100 percent planned, under 80 percent planned, and planned but nothing approved; the table groups by planning group and shows capacity, planned, free, planned percent, approved, actual, OT and logged against approved.
 
-*Image: Resource utilization: capacity tiles, quick filters and a per-person table grouped by planning group*
+![Resource utilization: capacity tiles, quick filters and a per-person table grouped by planning group](img/13-utilization.jpg)
 
 ### Monthly OT
 
 OT per person by pay-type multiplier, for the OT month rather than the calendar month, so the cut-off is respected. Staff see only their own rows.
 
-*Image: Monthly OT: month navigation, OT hours and man-days tiles, approval status and a per-person table*
+![Monthly OT: month navigation, OT hours and man-days tiles, approval status and a per-person table](img/14-monthly-ot.jpg)
 
 ### Unplanned work
 
 Hours logged on projects that were not in the weekly plan, which is how a project that was never planned, is missing people, or drew people from elsewhere shows up. Each row names the project, the unplanned hours, who logged them and the reasons given.
 
-*Image: Unplanned work: period tabs, unplanned hours, projects and people tiles, and a per-project table with reasons*
+![Unplanned work: period tabs, unplanned hours, projects and people tiles, and a per-project table with reasons](img/15-unplanned-work.jpg)
 
 ### Who is on leave
 
 Everyone’s leave and WFH from the timesheet, pending and approved, with unpaid entries called out. List, calendar and unpaid-leave views, filtered by group and type, with a CSV export.
 
-*Image: Who is on leave: list, calendar and unpaid tabs, period filters and the day's leave tiles*
+![Who is on leave: list, calendar and unpaid tabs, period filters and the day's leave tiles](img/16-who-on-leave.jpg)
 
 ### Sync employees
 
 Employee data read from Microsoft Entra, read-only and only when an admin presses the button, so nobody is deleted by a background job. The page checks its own configuration first and names exactly which Entra app settings are missing, rather than failing silently. Changes are previewed before Sync is pressed.
 
-*Image: Sync employees: read-from-Entra and export buttons, with a warning naming the missing app settings*
+![Sync employees: read-from-Entra and export buttons, with a warning naming the missing app settings](img/17-sync-employees.jpg)
 
 ### Timesheet settings
 
 Month-by-month period locks: a locked month takes no new, edited or approved entries unless it is unlocked again, with a reason. OT policy and the OT cut-off day sit below.
 
-*Image: Timesheet settings: a year of monthly periods with open status and a lock button on each*
+![Timesheet settings: a year of monthly periods with open status and a lock button on each](img/18-timesheet-settings.jpg)
 
 ### Other cost categories
 
 Categories for a project’s non-labor costs in the P/L. Each has a Thai and an English name, a code used by the Excel import, and a field type. Categories in use can be hidden but not deleted, so historic costs keep their category.
 
-*Image: Other cost categories: add-category form and a reorderable table with code, field, usage count and status*
+![Other cost categories: add-category form and a reorderable table with code, field, usage count and status](img/19-cost-categories.jpg)
 
 ### Users and roles
 
 The permission matrix itself: a row per user, a column per role, set by ticking. People sign in with SSO using their email, so accounts are managed here rather than created with passwords. Users can be deactivated, never deleted, which keeps the audit trail intact. The last-login column shows who actually uses the system.
 
-*Image: Users and roles: active, deactivated and all tabs, with a tick matrix of users against roles and last login*
+![Users and roles: active, deactivated and all tabs, with a tick matrix of users against roles and last login](img/20-users-roles.jpg)
 
 ### Approval emails
 
 A daily summary to each approver on working days, sent only to people with something waiting, with a configurable send time and an overdue threshold. Test-send and send-now buttons, and a log of the last 100 emails with recipient, items and delivery status.
 
-*Image: Approval emails: daily summary settings, test and send buttons, and the sent-email log with status*
+![Approval emails: daily summary settings, test and send buttons, and the sent-email log with status](img/21-approval-emails.jpg)
 
 ### Seasonal themes
 
 The WOLF logo gains an accessory and the background changes in each season, by date in the company’s time zone, and is left plain for anyone who turns reduced motion on. Christmas, New Year, Chinese New Year and Songkran each have a preview and a try-it-across-WOLF link.
 
-*Image: Seasonal themes: four season cards with logo previews, dates and status*
+![Seasonal themes: four season cards with logo previews, dates and status](img/22-seasonal-themes.jpg)
 
 ## Responsibilities
 
